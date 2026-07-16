@@ -5,7 +5,7 @@ This repository is the public download channel for Side by Side, a private Windo
 ## Install
 
 1. Open the [latest release](https://github.com/JayTargaryen/side-by-side-releases/releases/latest).
-2. Download `Side by Side Setup <version>.exe`.
+2. Download `Side-by-Side-Setup-<version>.exe`.
 3. Run the installer on both Windows computers.
 
 Side by Side is currently available for Windows x64. The installer is not yet signed with a commercial code-signing certificate, so Windows SmartScreen may ask you to confirm that you want to run it.
